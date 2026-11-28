@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.sqlite3*
+*.key
+*.log
+.env*
+chatgpt-device.json
+tunnel*
+*.before-*
+isolated-display/
+gui_discovery_lab_approved.json

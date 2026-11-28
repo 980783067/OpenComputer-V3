@@ -1,0 +1,66 @@
+{
+  "xcalc": {
+    "program": "/usr/bin/xcalc",
+    "args": [],
+    "dbus": false,
+    "fixture": "none"
+  },
+  "mousepad": {
+    "program": "/usr/bin/mousepad",
+    "args": [
+      "--disable-server",
+      "/home/v3/document.txt"
+    ],
+    "dbus": true,
+    "fixture": "text"
+  },
+  "thunar": {
+    "program": "/usr/bin/thunar",
+    "args": [
+      "--window",
+      "/home/v3"
+    ],
+    "dbus": true,
+    "fixture": "none"
+  },
+  "xclock": {
+    "program": "/usr/bin/xclock",
+    "args": [
+      "-geometry",
+      "260x260+0+0"
+    ],
+    "dbus": false,
+    "fixture": "none"
+  },
+  "xeyes": {
+    "program": "/usr/bin/xeyes",
+    "args": [
+      "-geometry",
+      "260x180+0+0"
+    ],
+    "dbus": false,
+    "fixture": "none"
+  },
+  "gucharmap": {
+    "program": "/usr/bin/gucharmap",
+    "args": [],
+    "dbus": true,
+    "fixture": "none"
+  },
+  "ristretto": {
+    "program": "/usr/bin/ristretto",
+    "args": [
+      "/home/v3/sample.png"
+    ],
+    "dbus": true,
+    "fixture": "image"
+  },
+  "atril": {
+    "program": "/usr/bin/atril",
+    "args": [
+      "/home/v3/sample.pdf"
+    ],
+    "dbus": true,
+    "fixture": "pdf"
+  }
+}
